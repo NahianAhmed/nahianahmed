@@ -72,7 +72,14 @@ I'm a Software Engineer at **IdeaScale**, on the API & Integration team.
 
 ## 📚 Education
 
-**B.Sc. in Computer Science and Engineering**, Daffodil International University (CGPA 3.88/4.00)
+**B.Sc. in Computer Science and Engineering**, Daffodil International University, 2015–2019 (CGPA 3.88/4.00)
+
+## 🏅 Certifications & languages
+
+- B-JET (Bangladesh-Japan ICT Engineers' Training Program) by JICA
+- Japanese: JLPT N4
+- English: professional working proficiency
+- Bangla: native
 
 ## 🌱 Currently exploring
 
