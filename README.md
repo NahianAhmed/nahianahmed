@@ -18,7 +18,7 @@ With **6+ years** of professional experience, I build scalable, secure backend s
 - **RAG & semantic search:** embeddings and vector search on PostgreSQL pgvector and OpenSearch
 - **API security:** OAuth 2.0/2.1, JWT, and Client ID Metadata Documents (CIMD)
 
-I'm a Software Engineer at **IdeaScale**, on the API & Integration team.
+I'm a Software Engineer at **IdeaScale**.
 
 ## 🧰 Tech stack
 
